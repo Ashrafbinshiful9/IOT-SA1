@@ -1,0 +1,2 @@
+seed,target_events,actual_events,eligible_candidate_windows,modified_positions,affected_edges,window_edges,baseline_speed_min_kmh,baseline_speed_max_kmh,rule_threshold_kmh,isolation_threshold
+44,100,100,125805,3900,4000,40,10,120,160.0,0.6877416691196494

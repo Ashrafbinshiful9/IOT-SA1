@@ -1,0 +1,2 @@
+source_observations,valid_feature_observations,recordings,segments,recording_gaps_over_300s,gps_jump_flags_over_160kmh,invalid_time_differences,speed_over_120kmh_excluded,rf_points_predicted,lstm_points_predicted,cnn_points_predicted,lstm_sequences,cnn_sequences
+370091,370085,72,72,79,261,587,30345,339002,63180,63180,63180,63180

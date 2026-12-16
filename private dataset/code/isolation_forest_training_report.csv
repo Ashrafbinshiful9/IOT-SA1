@@ -1,0 +1,2 @@
+seed,features,transform,threshold,calibration_target_alert_rate,calibration_observed_alert_rate,public_training_edges,public_calibration_edges,public_training_tracks,public_calibration_tracks,rule_speed_kmh,training_reference
+42,"speed_kmh,distance_m,time_delta_sec",log1p,0.6877416691196494,0.01,0.009990583090694578,100000,92387,594,149,160.0,valid public edges; not verified normal

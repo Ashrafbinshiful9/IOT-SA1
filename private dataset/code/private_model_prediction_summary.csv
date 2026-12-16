@@ -1,0 +1,10 @@
+model,predicted_observations,class,count,percentage,mean_confidence
+Random_Forest,339002,Stationary,100451,29.631,0.9942
+Random_Forest,339002,Slow_Traffic,77909,22.982,0.9942
+Random_Forest,339002,Cruising,160642,47.387,0.9942
+LSTM,63180,Stationary,19400,30.706,0.9627
+LSTM,63180,Slow_Traffic,14328,22.678,0.9627
+LSTM,63180,Cruising,29452,46.616,0.9627
+1D_CNN,63180,Stationary,6398,10.127,0.9292
+1D_CNN,63180,Slow_Traffic,27587,43.664,0.9292
+1D_CNN,63180,Cruising,29195,46.209,0.9292

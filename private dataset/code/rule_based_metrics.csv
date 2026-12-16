@@ -1,0 +1,2 @@
+evaluated_edges,excluded_edges,TP,FP,TN,FN,accuracy,precision,recall,f1,apparent_false_positive_rate,baseline_valid_edges,baseline_alerts,baseline_alert_rate,injected_points,injected_points_detected,injected_point_recall
+369347,738,6726,261,362356,4,0.9992825175241711,0.9626449119793903,0.999405646359584,0.9806809069038419,0.0007197676887735544,369347,261,0.000706652551665507,3365,3365,1.0

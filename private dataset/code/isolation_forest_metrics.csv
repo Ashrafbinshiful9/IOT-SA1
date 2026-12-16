@@ -1,0 +1,2 @@
+model,evaluated_edges,excluded_edges,TP,FP,TN,FN,accuracy,precision,recall,f1,apparent_false_positive_rate,baseline_valid_edges,baseline_alerts,baseline_alert_rate,injected_points,injected_points_detected,injected_point_recall
+Isolation_Forest,369347,738,6730,265,362352,0,0.9992825175241711,0.9621157969978557,1.0,0.9806921675774135,0.0007307986112068657,369347,269,0.000728312399992419,3365,3365,1.0
