@@ -1,0 +1,1 @@
+taxi_id,timestamp,longitude,latitude,prev_lat,prev_lon,prev_time,time_delta_sec,time_delta_hr,distance_km,speed_kmh
